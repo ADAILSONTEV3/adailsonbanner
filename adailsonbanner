@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "title": "Atualização disponível!",
+  "points": [
+    "Mal posso esperar para te ver na nova versão.",
+    "Clique “Atualize Agora" para baixar a versão mais recente do nosso canal do Telegram."
+  ],
+  "update_link": "YOUR_TELEGRAM_CHANNEL_LINK",
+  "cancel_text": "Não Agora",
+  "update_text": "Atualizar agora"
+}
